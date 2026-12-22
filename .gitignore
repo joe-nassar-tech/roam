@@ -1,0 +1,30 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+captures/
+.qa/
+.DS_Store
+*.local
+
+# Local production tools and private working files
+/scripts/capture.mjs
+/scripts/reel/
+/roam/
+/02-roam.md
+/example.txt
+.env*
+*.log
+
+# Exports and generated artifacts
+*.mp4
+*.webm
+*.mov
+*.wav
+*.pcm
+*.zip
+*.tsbuildinfo
+coverage/
+output/
+out/
+.vite/
